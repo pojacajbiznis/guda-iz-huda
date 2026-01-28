@@ -1,0 +1,260 @@
+{
+    "item_0": {
+        "key": "palacinka-nutella",
+        "name": "Palačinka Nutella",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6613be658aa561a2bc33e0cd/45f97fbc-f675-11ee-8a75-42d5a86178e5_img_2957.png",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "capricciosa-36cm-sa-namazima-(6-parceta)",
+        "name": "Capricciosa 36cm SA NAMAZIMA (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "capricciosa-36cm-(6-parceta)",
+        "name": "Capricciosa 36cm (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "capricciosa-36cm-sa-namazima-(6-parceta)",
+        "name": "Capricciosa 36cm SA NAMAZIMA (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "palacinka-kapri",
+        "name": "Palačinka Kapri",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/7ea1b5d2-f58f-11ee-a775-8ad720e5571c_guda_iz_huda_0960.jpg",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "dubai-palacinka",
+        "name": "Dubai Palačinka",
+        "img": "https://imageproxy.wolt.com/assets/67445f3a0b1ec17f7e2e9b58",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "palacinka-snickers",
+        "name": "Palačinka Snickers",
+        "img": "https://imageproxy.wolt.com/assets/668d31d7d3a75717b3d79d05",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "palacinka-pistaci",
+        "name": "Palačinka Pistaći",
+        "img": "https://imageproxy.wolt.com/assets/668d377cd3a75717b3d79d46",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "nutella-waffle",
+        "name": "Nutella Waffle",
+        "img": "https://imageproxy.wolt.com/assets/6725555591cb8538c9497b93",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "pepperoni-pizza-punjena-korica-36cm",
+        "name": "Pepperoni Pizza Punjena Korica 36cm",
+        "img": "https://imageproxy.wolt.com/assets/67255858483ce579a1e548cf",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "pepperoni-pizza-punjena-korica-36cm",
+        "name": "Pepperoni Pizza Punjena Korica 36cm",
+        "img": "https://imageproxy.wolt.com/assets/67255858483ce579a1e548cf",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "eurokrem-waffle",
+        "name": "Eurokrem Waffle",
+        "img": "https://imageproxy.wolt.com/assets/6725559d0913ba2fc93d8b7c",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "capricciosa-36cm-sa-namazima-(6-parceta)",
+        "name": "Capricciosa 36cm SA NAMAZIMA (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "capricciosa-36cm-sa-namazima-(6-parceta)",
+        "name": "Capricciosa 36cm SA NAMAZIMA (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "pepperoni-pizza-punjena-korica-36cm",
+        "name": "Pepperoni Pizza Punjena Korica 36cm",
+        "img": "https://imageproxy.wolt.com/assets/67255858483ce579a1e548cf",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "capricciosa-36cm-(6-parceta)",
+        "name": "Capricciosa 36cm (6 parčeta)",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/9c626aa8-f58f-11ee-8aa0-8a6886c2bb98_guda_iz_huda_0785.jpg",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "pepperoni-pizza-punjena-korica-36cm",
+        "name": "Pepperoni Pizza Punjena Korica 36cm",
+        "img": "https://imageproxy.wolt.com/assets/67255858483ce579a1e548cf",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "pistaci-pizza-36cm",
+        "name": "Pistaći Pizza 36cm",
+        "img": "https://imageproxy.wolt.com/assets/668d7dd1cea98734d057a23b",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "pileci-namaz-pica-parce",
+        "name": "Pileći namaz pica parče",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/a12adf7a-f58f-11ee-9d01-c61e6e91334b_guda_iz_huda_0828.jpg",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "govedji-namaz-pica-parce",
+        "name": "Goveđi namaz pica parče",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/a1fbf4b6-f58f-11ee-b1b0-32a9eec62e04_guda_iz_huda_0853.jpg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "pistaci-pizza-parce-(minimum-3-parceta)",
+        "name": "Pistaći pizza parče (minimum 3 parčeta)",
+        "img": "https://imageproxy.wolt.com/assets/668d7e4a444b0c47a8c32e2c",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "pica-parce-capricciosa",
+        "name": "Pica parče Capricciosa",
+        "img": "https://imageproxy.wolt.com/assets/668d29e1444b0c47a8c32c8b",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "sendvic",
+        "name": "Sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6613be658aa561a2bc33e0cd/f55ec96c-f675-11ee-9c28-d21d39e95e9d_img_2959.png",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "pileci-sendvic",
+        "name": "Pileći Sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6613be658aa561a2bc33e0cd/349376f0-f676-11ee-a974-36a726246ae4_img_2958.png",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "govedji-sendvic",
+        "name": "Goveđi Sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/93768028-f58f-11ee-9867-aa868ab2295a_guda_iz_huda_0925.jpg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "kulen-sendvic",
+        "name": "Kulen Sendvič",
+        "img": "https://imageproxy.wolt.com/assets/6725404d483ce579a1e54730",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "nutella-waffle",
+        "name": "Nutella Waffle",
+        "img": "https://imageproxy.wolt.com/assets/6725555591cb8538c9497b93",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "eurokrem-waffle",
+        "name": "Eurokrem Waffle",
+        "img": "https://imageproxy.wolt.com/assets/6725559d0913ba2fc93d8b7c",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "pistaci-waffle",
+        "name": "Pistaći Waffle",
+        "img": "https://imageproxy.wolt.com/assets/67255735483ce579a1e548cd",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "palacinka-nutella",
+        "name": "Palačinka Nutella",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6613be658aa561a2bc33e0cd/45f97fbc-f675-11ee-8a75-42d5a86178e5_img_2957.png",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "palacinka-eurokrem",
+        "name": "Palačinka Eurokrem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/88692d70-f58f-11ee-8e8a-aa8a71ea0282_guda_iz_huda_0950.jpg",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "palacinka-dzem",
+        "name": "Palačinka Džem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/86b7a416-f58f-11ee-bdff-d23c12d6cc1a_guda_iz_huda_0960.jpg",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "palacinka-kapri",
+        "name": "Palačinka Kapri",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/7ea1b5d2-f58f-11ee-a775-8ad720e5571c_guda_iz_huda_0960.jpg",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "palacinka-snickers",
+        "name": "Palačinka Snickers",
+        "img": "https://imageproxy.wolt.com/assets/668d31d7d3a75717b3d79d05",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "palacinka-pistaci",
+        "name": "Palačinka Pistaći",
+        "img": "https://imageproxy.wolt.com/assets/668d377cd3a75717b3d79d46",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "dubai-palacinka",
+        "name": "Dubai Palačinka",
+        "img": "https://imageproxy.wolt.com/assets/67445f3a0b1ec17f7e2e9b58",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "coca-cola-0.33l",
+        "name": "Coca cola 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/66ef11a2-f7ef-11ee-af46-8e8ed88d36e5_coca_cola_limenka_033l_500x500.jpg",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "coca-cola-zero-0.33l",
+        "name": "Coca cola zero 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/682094ba-f7ef-11ee-b18b-b6406ca23307_coca_cola_zero_limenka_0.33l_500x500.jpg",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "fanta-0.33l",
+        "name": "Fanta 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/6d5fa998-f7ef-11ee-990c-2217ae419651_fanta_limenka_033l_500x500.jpg",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "rosa-0.5l",
+        "name": "Rosa 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/72125206-f7ef-11ee-a3e1-b234191e562a_mineralna_voda_ng_rosa_05l_500x500.jpg",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "next-socni-limun-0.4l",
+        "name": "Next sočni limun 0.4l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/076b2e4a-f7f0-11ee-a6eb-167b89da32a8_next_lemonades_basic_lemon_1.25_500x500__2_.jpg",
+        "desc": ""
+    },
+    "item_41": {
+        "key": "next-limun-i-nana-0.4l",
+        "name": "Next limun i nana 0.4l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/085e25c8-f7f0-11ee-b39d-72f8e353914a_next_lemonades_lemon_mint_0.4_pet_500x500.jpg",
+        "desc": ""
+    },
+    "item_42": {
+        "key": "next-joy-narandza-0.5l",
+        "name": "Next joy narandža 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/shared/095cbb42-f7f0-11ee-9c75-2217ae419651_napitak_narandza_next_joy_0.5l_500x500__1_.jpg",
+        "desc": ""
+    }
+}

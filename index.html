@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUDA IZ HUDA | Najbolje Pizze i Slatkiši</title>
+    <meta name="description"
+        content="Guda iz huda - Najbolje pizze, palacinke, waffle i sendvici u Nišu. Autentični ukusi i kvalitetni sastojci.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="guda-iz-huda-logo.avif" alt="Guda iz Huda Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#about">O nama</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>GUDA IZ HUDA</h1>
+                <p>Gde svaki zalogaj je prava poslastica!</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Pogledaj Meni</a>
+                    <a href="#delivery" class="btn secondary">Naruči Odmah</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats fade-in">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>1000+</h3>
+                    <p>Zadovoljnih mušterija</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Jela u meniju</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Dostava</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5★</h3>
+                    <p>Ocena</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="pizze">Pizze</button>
+                <button class="tab-btn" data-tab="palacinke">Palacinke</button>
+                <button class="tab-btn" data-tab="waffle">Waffle</button>
+                <button class="tab-btn" data-tab="sendvici">Sendviči</button>
+                <button class="tab-btn" data-tab="napitci">Napitci</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Pizze Tab -->
+                <div class="tab-content active" id="pizze">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/capricciosa-36cm-(6-parceta).webp" alt="Capricciosa" loading="lazy">
+                                <div class="menu-badge">Popularno</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Capricciosa 36cm</h3>
+                                <p>Klasična pizza sa šunkom, pečurkama i maslinama</p>
+                                <div class="menu-price">6 parčeta</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pepperoni-pizza-punjena-korica-36cm.webp" alt="Pepperoni Punjena Korica" loading="lazy">
+                                <div class="menu-badge">Novo</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pepperoni Pizza Punjena Korica</h3>
+                                <p>Sočna pepperoni pizza sa punjenom koricom</p>
+                                <div class="menu-price">36cm</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pistaci-pizza-36cm.webp" alt="Pistaći Pizza" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pistaći Pizza 36cm</h3>
+                                <p>Egzotična pizza sa pistaćima i specijalnim sosom</p>
+                                <div class="menu-price">36cm</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pica-parce-capricciosa.webp" alt="Pica parče Capricciosa" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pica parče Capricciosa</h3>
+                                <p>Parče klasične capricciose</p>
+                                <div class="menu-price">Po komadu</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pistaci-pizza-parce-(minimum-3-parceta).webp" alt="Pistaći pizza parče" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pistaći pizza parče</h3>
+                                <p>Parče egzotične pistaći pizze</p>
+                                <div class="menu-price">Min 3 komada</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/govedji-namaz-pica-parce.webp" alt="Goveđi namaz pica parče" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Goveđi namaz pica parče</h3>
+                                <p>Pizza sa goveđim namazom</p>
+                                <div class="menu-price">Po komadu</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pileci-namaz-pica-parce.webp" alt="Pileći namaz pica parče" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pileći namaz pica parče</h3>
+                                <p>Pizza sa pilećim namazom</p>
+                                <div class="menu-price">Po komadu</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Palacinke Tab -->
+                <div class="tab-content" id="palacinke">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-nutella.webp" alt="Palačinka Nutella" loading="lazy">
+                                <div class="menu-badge">Bestseller</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Nutella</h3>
+                                <p>Kremasta nutella sa svežim voćem</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-eurokrem.webp" alt="Palačinka Eurokrem" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Eurokrem</h3>
+                                <p>Omiljeni eurokrem sa plazmom</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-dzem.webp" alt="Palačinka Džem" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Džem</h3>
+                                <p>Slatka palačinka sa džemom</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-kapri.webp" alt="Palačinka Kapri" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Kapri</h3>
+                                <p>Sveže voće i krem</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-snickers.webp" alt="Palačinka Snickers" loading="lazy">
+                                <div class="menu-badge">Hit</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Snickers</h3>
+                                <p>Ukus kao omiljena čokoladica</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/palacinka-pistaci.webp" alt="Palačinka Pistaći" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Palačinka Pistaći</h3>
+                                <p>Egzotični pistaći ukus</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/dubai-palacinka.webp" alt="Dubai Palačinka" loading="lazy">
+                                <div class="menu-badge">Luksuzno</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Dubai Palačinka</h3>
+                                <p>Luksuzna palačinka sa zlatom</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Waffle Tab -->
+                <div class="tab-content" id="waffle">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/nutella-waffle.webp" alt="Nutella Waffle" loading="lazy">
+                                <div class="menu-badge">Popularno</div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Nutella Waffle</h3>
+                                <p>Vafel sa kremastom nutellom</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/eurokrem-waffle.webp" alt="Eurokrem Waffle" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Eurokrem Waffle</h3>
+                                <p>Vafel sa eurokremom</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pistaci-waffle.webp" alt="Pistaći Waffle" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pistaći Waffle</h3>
+                                <p>Vafel sa pistaćima</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sendvici Tab -->
+                <div class="tab-content" id="sendvici">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/sendvic.webp" alt="Sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Sendvič</h3>
+                                <p>Klasičan sendvič</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/pileci-sendvic.webp" alt="Pileći Sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pileći Sendvič</h3>
+                                <p>Sočan pileći sendvič</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/govedji-sendvic.webp" alt="Goveđi Sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Goveđi Sendvič</h3>
+                                <p>Jaki goveđi sendvič</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/kulen-sendvic.webp" alt="Kulen Sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Kulen Sendvič</h3>
+                                <p>Ljuti kulen sendvič</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Napitci Tab -->
+                <div class="tab-content" id="napitci">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/coca-cola-0.33l.webp" alt="Coca cola" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Coca cola 0.33l</h3>
+                                <p>Klasično osveženje</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/coca-cola-zero-0.33l.webp" alt="Coca cola zero" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Coca cola zero 0.33l</h3>
+                                <p>Bez šećera</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/fanta-0.33l.webp" alt="Fanta" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Fanta 0.33l</h3>
+                                <p>Osvežavajuća narandža</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/rosa-0.5l.webp" alt="Rosa" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Rosa 0.5l</h3>
+                                <p>Mineralna voda</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/next-socni-limun-0.4l.webp" alt="Next sočni limun" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Next sočni limun 0.4l</h3>
+                                <p>Svež limun</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/next-limun-i-nana-0.4l.webp" alt="Next limun i nana" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Next limun i nana 0.4l</h3>
+                                <p>Osvežavajuća nana</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-image">
+                                <img src="img/next-joy-narandza-0.5l.webp" alt="Next joy narandža" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Next joy narandža 0.5l</h3>
+                                <p>Voćna radost</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>O Nama</h2>
+                    <p>Guda iz huda je mesto gde se susreću tradicionalni ukusi i moderna kuhinja. Naša misija je da svakom zalogaju pružimo maksimalni užitak i kvalitet.</p>
+                    <p>Koristimo samo najkvalitetnije sastojke i pripremamo jela sa puno ljubavi. Naše pizze su prave, naše palacinke su slatke kao san, a naše waffle-je su nezaboravne.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-award"></i>
+                            <span>Kvalitet</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Ljubav</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Brzina</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="guda-iz-huda-logo.avif" alt="Guda iz Huda">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Najbrža dostava najukusnijih jela!</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/en/srb/nis/restaurant/guda-iz-huda" target="_blank"
+                    class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://glovoapp.com/sr/rs/nis/stores/guda-iz-huda-nis" target="_blank"
+                    class="btn-delivery glovo-bg">
+                    <i class="fas fa-bicycle"></i> Naruči na Glovo-u
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <h2>Kontakt & Lokacija</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p style="margin-bottom: 3rem;">Naša vrata su uvek otvorena za vas!</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>29a, Trg Svetog Save 18000, Niš</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0665507711" style="color: inherit; text-decoration: none;">066 5507711</a></p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Svaki dan: 9 AM–1 AM</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2959.3921854022083!2d21.91801227605823!3d43.32056327388148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b10010eadef5%3A0xb713b5beea0244e1!2sGuda%20iz%20huda!5e1!3m2!1sen!2srs!4v1769358535463!5m2!1sen!2srs" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="guda-iz-huda-logo.avif" alt="Guda iz Huda Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Gde svaki zalogaj je prava poslastica!</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/gudaizhuda_food/?hl=en" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#about">O nama</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/en/srb/nis/restaurant/guda-iz-huda" target="_blank">Wolt</a>
+                        </li>
+                        <li><a href="https://glovoapp.com/sr/rs/nis/stores/guda-iz-huda-nis" target="_blank">Glovo</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 13px; margin-top: 3rem;">
+                &copy; 2026 GUDA IZ HUDA. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Tab Functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.dataset.tab;
+
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                tabContents.forEach(content => {
+                    content.classList.remove('active');
+                    if (content.id === tabId) {
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>
